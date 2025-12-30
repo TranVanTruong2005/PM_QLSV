@@ -17,6 +17,21 @@ namespace DAL
                               FROM MonHoc");
         }
 
+        public DataTable Load(int id)
+        {
+            SqlCommand cmd = new SqlCommand( @"SELECT ID, MaMonHoc, TenMonHoc, SoGio, ID_HinhThuc
+                                               FROM MonHoc
+                                               WHERE ID_HinhThuc = @ID_HinhThuc");
+
+            cmd.Parameters.AddWithValue("@ID_HinhThuc", id);
+            cmd.Connection = conn;
+
+            SqlDataAdapter da = new SqlDataAdapter(cmd);
+            DataTable dt = new DataTable();
+            da.Fill(dt);
+            return dt;
+        }
+
         public void Insert(MonHoc_DTO ob)
         {
             SqlCommand cmd = new SqlCommand(@"INSERT INTO MonHoc

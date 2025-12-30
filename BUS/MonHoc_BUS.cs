@@ -17,10 +17,10 @@ namespace BUS
         {
             return dal.Load();
         }
-        /*public DataTable Load(int id)
+        public DataTable Load(int id)
         {
             return dal.Load(id);
-        }*/
+        }
 
         public void Insert(MonHoc_DTO ob)
         {

@@ -70,6 +70,12 @@
     <Compile Include="KhoaHoc.Designer.cs">
       <DependentUpon>KhoaHoc.cs</DependentUpon>
     </Compile>
+    <Compile Include="LanThi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LanThi.Designer.cs">
+      <DependentUpon>LanThi.cs</DependentUpon>
+    </Compile>
     <Compile Include="Login.cs">
       <SubType>Form</SubType>
     </Compile>

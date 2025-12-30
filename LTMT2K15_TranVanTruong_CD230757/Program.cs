@@ -8,9 +8,6 @@ namespace LTMT2K15_TranVanTruong_CD230757
 {
     static class Program
     {
-        /// <summary>
-        /// The main entry point for the application.
-        /// </summary>
         [STAThread]
         static void Main()
         {

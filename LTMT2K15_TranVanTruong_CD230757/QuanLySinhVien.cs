@@ -84,5 +84,10 @@ namespace LTMT2K15_TranVanTruong_CD230757
             f.MdiParent = this;
             f.Show();
         }
+
+        private void thôngTinToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

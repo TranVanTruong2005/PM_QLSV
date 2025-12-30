@@ -18,10 +18,9 @@ namespace DAL
         }
         public DataTable Load(int id)
         {
-            SqlCommand cmd = new SqlCommand(@"
-                SELECT ID, TenHinhThuc, ID_HocKy
-                FROM HinhThuc
-                WHERE ID_HocKy = @ID_HocKy");
+            SqlCommand cmd = new SqlCommand(@"SELECT ID, HinhThuc, ID_HocKy
+                                              FROM HinhThuc
+                                              WHERE ID_HocKy = @ID_HocKy");
 
             cmd.Parameters.AddWithValue("@ID_HocKy", id);
             cmd.Connection = conn;
@@ -29,9 +28,9 @@ namespace DAL
             SqlDataAdapter da = new SqlDataAdapter(cmd);
             DataTable dt = new DataTable();
             da.Fill(dt);
-
             return dt;
         }
+
 
         public void Insert(HinhThuc_DTO ob)
         {
